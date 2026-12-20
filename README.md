@@ -1,3 +1,27 @@
+# Bookends — personal Viwoods copy
+
+This is [seshakiran’s copy](https://github.com/seshakiran/bookends.koplugin) of [AndyHazz/bookends.koplugin](https://github.com/AndyHazz/bookends.koplugin), pinned to **v5.31.0**. Original author: **AndyHazz**. Upstream attribution and license are retained.
+
+## Installed version and scope
+
+The official **v5.31.0** release was installed on the originating Viwoods AiPaper Mini and read back byte for byte. This branch adds installation notes only; the plugin’s reading behavior is unchanged. Timed/adaptive reading is implemented separately in [Focus Reader](https://github.com/seshakiran/focusreader.koplugin), not in Bookends.
+
+## Install or reinstall
+
+1. Fully close KOReader. Download the official [v5.31.0 release](https://github.com/AndyHazz/bookends.koplugin/releases/tag/v5.31.0).
+2. Extract `bookends.koplugin` directly into KOReader’s `plugins` folder. On the originating Viwoods, USB File Transfer exposes it as `/koreader/plugins/`.
+3. Restart KOReader and open a book. Keep a backup before replacing an existing plugin folder; do not overwrite KOReader’s `settings` or book sidecars.
+
+Open a book → typeset/document menu → **Bookends → Bookends settings → Enable bookends**. Use the preset library or add a line at a screen position. Installation alone leaves overlays disabled. Start with a small preset so overlays fit your existing reading margins.
+
+File-transfer verification confirms the installed bytes. It does not prove every reading layout on Viwoods or Boox Tab X C; check a familiar book after enabling the visual feature. Device paths can differ on other Android readers.
+
+## Original project documentation
+
+The author’s README follows. Its feature descriptions belong to the upstream project.
+
+---
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/bookends-logo-dark.png">
