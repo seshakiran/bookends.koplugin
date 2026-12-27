@@ -1,3 +1,5 @@
+[Current release notes and update guidance](RELEASE_NOTES.md)
+
 # Bookends — personal Viwoods copy
 
 This is [seshakiran’s copy](https://github.com/seshakiran/bookends.koplugin) of [AndyHazz/bookends.koplugin](https://github.com/AndyHazz/bookends.koplugin), pinned to **v5.31.0**. Original author: **AndyHazz**. Upstream attribution and license are retained.
