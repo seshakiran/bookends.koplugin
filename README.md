@@ -1,4 +1,10 @@
-[Current release notes and update guidance](RELEASE_NOTES.md)
+<!-- plugin-news -->
+## What’s new in Bookends 5.31.0
+
+This fork documents installation and setup for the upstream reader. Timed reading is available separately in Focus Reader.
+
+[Changelog](CHANGELOG.md) · [Release details](RELEASE_NOTES.md) · [Setup and update notes](RELEASE_NOTES.md)
+<!-- /plugin-news -->
 
 # Bookends — personal Viwoods copy
 
